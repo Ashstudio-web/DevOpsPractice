@@ -9,4 +9,8 @@
         <name>CustomField</name>
     </types>
     <version>59.0</version>
+    <types>
+    <members>StudentHandler</members>
+    <name>ApexClass</name>
+</types>
 </Package>
